@@ -1,1 +1,1 @@
-{"key":"rust-v0.177.0","publishedAt":"2026-12-11T00:32:06Z"}
+{"key":"rust-v0.176.1","publishedAt":"2026-12-11T04:46:14Z"}
